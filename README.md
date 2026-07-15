@@ -25,14 +25,9 @@ The model is trained on **Think Like a Monk** by Jay Shetty.
    uv sync
    ```
 
-3. Create a `.env` file in the project root:
-   ```
-   HF_TOKEN=your_huggingface_token_here
-   ```
+3. Add your training text file at `data/Think_Like_Monk.txt`.
 
-4. Add your training text file at `data/input.txt`.
-
-5. Launch Jupyter and open `llm-train.ipynb`:
+4. Launch Jupyter and open `llm-train.ipynb`:
    ```bash
    uv run jupyter notebook
    ```
